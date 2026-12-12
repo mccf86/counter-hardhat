@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Saídas do Hardhat
+artifacts/
+cache/
+types/
+coverage/
+dist/
+
+# Deployments locais do Ignition
+ignition/deployments/chain-31337/
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
